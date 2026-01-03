@@ -84,8 +84,6 @@ header {
   color: var(--text-muted);
 }
 
-/* MENU */
-
 .menu {
   display: flex;
   gap: 8px;
@@ -325,14 +323,9 @@ a:hover {
   text-shadow: 0 0 8px rgba(74, 222, 128, 0.6);
 }
 
-/* visited links – махаме лилавото */
 a:visited {
   color: var(--accent-blue);
 }
-
-/* ==============================
-   IFRAMES (MAPS / WIKIPEDIA)
-   ============================== */
 
 .iframe-wrapper {
   width: 100%;
